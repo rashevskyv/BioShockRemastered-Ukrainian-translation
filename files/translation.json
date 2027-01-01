@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "title_id": "0100AD10102B2000",
+  "translation": {
+    "name": "Українізація",
+    "lang": "uk",
+    "game_language": "en-US",
+    "version": "2"
+  },
+  "update": {
+    "type": "catalog_index",
+    "index_url": "https://raw.githubusercontent.com/rashevskyv/BioShockRemastered-Ukrainian-translation/main/index.json",
+    "translation_id": "rashevskyv-bioshock-remastered-uk",
+    "game_version": "1.0.2",
+    "content_sha256": "99260695166893fef2b312b3f7def36eebf30650fd57e578927c1dd7698db1bd"
+  }
+}

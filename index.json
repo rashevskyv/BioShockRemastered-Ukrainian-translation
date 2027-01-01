@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "titles": {
+    "0100AD10102B2000": {
+      "translations": [
+        {
+          "translation_id": "rashevskyv-bioshock-remastered-uk",
+          "display_name": "Українізація",
+          "author": "Екзордіум, InKviZ",
+          "game_language": "en-US",
+          "builds": [
+            {
+              "game_version": "1.0.2",
+              "translation_version": "2",
+              "content_sha256": "99260695166893fef2b312b3f7def36eebf30650fd57e578927c1dd7698db1bd",
+              "archive_sha256": "c7a8deee0b32db0c309d53aa67d806aabbe21a28217d0caa0972505fc38eb03f",
+              "size": 931073722,
+              "updated_at": 1798797838,
+              "url": "https://github.com/rashevskyv/BioShockRemastered-Ukrainian-translation/releases/download/v2/BioShockRemastered_UA_Switch_1.0.2_LayeredFS.zip"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
