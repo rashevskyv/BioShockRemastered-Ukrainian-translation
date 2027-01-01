@@ -1,0 +1,23 @@
+[
+  {
+    "name": "BioShock Remastered (UA): text",
+    "repo": "rashevskyv/BioShockRemastered-Ukrainian-translation",
+    "branch": "main",
+    "remote_dir": "files",
+    "local_dir": "/atmosphere/contents/0100AD10102B2000"
+  },
+  {
+    "name": "BioShock Remastered (UA): voice and video",
+    "repo": "rashevskyv/BioShockRemastered-Ukrainian-translation",
+    "branch": "main",
+    "remote_dir": "files-media",
+    "local_dir": "/atmosphere/contents/0100AD10102B2000"
+  },
+  {
+    "name": "BioShock Remastered (UA): patches",
+    "repo": "rashevskyv/BioShockRemastered-Ukrainian-translation",
+    "branch": "main",
+    "remote_dir": "files-patches",
+    "local_dir": "/atmosphere/exefs_patches"
+  }
+]
